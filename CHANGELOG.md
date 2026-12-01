@@ -10,4 +10,5 @@
 
 - Added the Combatant destructor
 
+- Added is_alive to check whether a combatant has HP remaning.
 

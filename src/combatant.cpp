@@ -15,3 +15,6 @@ Combatant::Combatant(const std::string& name, const std::string& side,
 
 Combatant::~Combatant() = default;
 
+bool Combatant::is_alive() const {
+    return current_hp > 0;
+}
