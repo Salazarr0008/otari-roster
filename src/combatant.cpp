@@ -12,3 +12,6 @@ Combatant::Combatant(const std::string& name, const std::string& side,
       damage(damage),
       initiative_modifier(initiative_modifier),
       initiative(0) {}
+
+Combatant::~Combatant() = default;
+

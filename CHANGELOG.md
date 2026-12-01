@@ -7,3 +7,7 @@
 - Added the class diagram and ten flowcharts
 
 - Added the combatant class decleration and constructor
+
+- Added the Combatant destructor
+
+
