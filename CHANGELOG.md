@@ -27,3 +27,5 @@
 - Added get_side so combatants can identify opponents.
 
 - Added Hero take_turn logic to attack the living monster with the lowest current HP
+
+- Added Hero::describe() to display the heros name, current and maximun HP, and armor class
