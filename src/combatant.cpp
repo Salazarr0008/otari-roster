@@ -1,6 +1,6 @@
 #include "combatant.h"
 #include <cstdlib>
-
+#include <iostream> 
 
 
 Combatant::Combatant(const std::string& name, const std::string& side,
@@ -44,4 +44,28 @@ void Combatant::roll_initiative() {
 }
 
 
+void Combatant::attack(Combatant* target) {
+    // Roll a d20 and add the attackers bonus
+    const int die_roll = std::rand() % 20 + 1;
+    const int attack_total = die_roll + attack_bonus;
 
+    // Save the targets armor class and name for this attack
+    const int target_ac = target->armor_class;
+    const std::string target_name = target->get_name();
+
+    // Show the roll, bonus, total, and armor class needed to hit
+    std::cout << name << " attacks " << target_name
+              << ": rolled " << die_roll << " + " << attack_bonus
+              << " = " << attack_total << " vs AC " << target_ac << ": ";
+
+    // A total equal to or higher than the target's AC counts as a hit.
+    if (attack_total >= target_ac) {
+        // Apply damage first so the output shows the updated HP.
+        target->take_damage(damage);
+        std::cout << "HIT for " << damage << " damage ("
+                  << target_name << " HP: "
+                  << target->get_current_hp() << ")\n";
+    } else {
+        std::cout << "MISS\n";
+    }
+}

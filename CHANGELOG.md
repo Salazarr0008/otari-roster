@@ -15,3 +15,7 @@
 - Added take_damage to subtract damage and keep hp from dropping below zero.
 
 - Added roll_initiative to roll a d20 and add the perception modifier.
+
+- Added combatants attacks to check for a hit, apply flat damage, and print the result
+
+
