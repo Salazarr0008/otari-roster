@@ -31,3 +31,5 @@
 - Added Hero::describe() to display the heros name, current and maximun HP, and armor class
 
 - Added the Monster class declaration and a constructor that passes starting stats to combatant
+
+- Added Monster turn logic to attack the first living hero in roster order.
