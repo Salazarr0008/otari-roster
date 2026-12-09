@@ -69,3 +69,8 @@ void Combatant::attack(Combatant* target) {
         std::cout << "MISS\n";
     }
 }
+
+
+std::string Combatant::get_name() const {
+    return name;
+}

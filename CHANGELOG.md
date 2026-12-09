@@ -18,4 +18,4 @@
 
 - Added combatants attacks to check for a hit, apply flat damage, and print the result
 
-
+- Added get_name to return the combatants name.
