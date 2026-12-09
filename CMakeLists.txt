@@ -56,7 +56,8 @@ endif()
 # one per line, and add a line each time you create a new one.
 # A file that is not listed is not compiled, and you will get "undefined reference" errors.
 add_library(otari_lib STATIC
-    src/TEMPLATE_SOURCE_FILE.cpp
+    src/combatant.cpp
+    src/hero.cpp
 )
 target_include_directories(otari_lib PUBLIC include)
 

@@ -22,4 +22,6 @@
 
 - Added get_current_hp to return a combatants remaining HP
 
+- Added the Hero class declaration and a constructor that passes starting stats to Combatant
+
 
