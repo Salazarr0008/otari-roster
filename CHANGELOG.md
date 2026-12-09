@@ -33,3 +33,5 @@
 - Added the Monster class declaration and a constructor that passes starting stats to combatant
 
 - Added Monster turn logic to attack the first living hero in roster order.
+
+- Added Monster::describe() to display the monsters name, current and maximum HP, and armor class

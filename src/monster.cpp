@@ -1,4 +1,6 @@
 #include "monster.h"
+#include <iostream>
+
 
 // Pass the starting stats to Combatant and set the side to "Monster"
 Monster::Monster(const std::string& name, int max_hp, int armor_class,
@@ -21,4 +23,10 @@ void Monster::take_turn(Combatant* roster[], int count) {
            return;
         }
     }
+}
+
+void Monster::describe() {
+    std::cout << name << " (Monster) HP: "
+              << current_hp << "/" << max_hp
+              << ", AC: " << armor_class << '\n';
 }
