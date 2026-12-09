@@ -1,4 +1,7 @@
 #include "combatant.h"
+#include <cstdlib>
+
+
 
 Combatant::Combatant(const std::string& name, const std::string& side,
                      int max_hp, int armor_class, int attack_bonus,
@@ -32,4 +35,13 @@ void Combatant::take_damage(int amount) {
         }
     }
 }
+
+void Combatant::roll_initiative() {
+    // Roll a d20 dice to get a number from 1 to 20.
+    int roll = std::rand() % 20 + 1;
+    // Adds the perception modifier and stores the total as initiative
+    initiative = roll + initiative_modifier;
+}
+
+
 

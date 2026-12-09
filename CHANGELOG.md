@@ -13,3 +13,5 @@
 - Added is_alive to check whether a combatant has HP remaning.
 
 - Added take_damage to subtract damage and keep hp from dropping below zero.
+
+- Added roll_initiative to roll a d20 and add the perception modifier.
