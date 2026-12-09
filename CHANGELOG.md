@@ -25,3 +25,5 @@
 - Added the Hero class declaration and a constructor that passes starting stats to Combatant
 
 - Added get_side so combatants can identify opponents.
+
+- Added Hero take_turn logic to attack the living monster with the lowest current HP
