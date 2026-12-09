@@ -18,3 +18,18 @@ Combatant::~Combatant() = default;
 bool Combatant::is_alive() const {
     return current_hp > 0;
 }
+
+
+
+void Combatant::take_damage(int amount) {
+    // Only applies damage when the amount is positive.
+    if (amount > 0) {
+        // Subtracts the damage from the combatants current HP.
+        current_hp -= amount;
+        // Keeps HP at zero even if the damage would drop it below zero.
+        if (current_hp < 0) {
+            current_hp = 0;
+        }
+    }
+}
+

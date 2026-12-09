@@ -12,3 +12,4 @@
 
 - Added is_alive to check whether a combatant has HP remaning.
 
+- Added take_damage to subtract damage and keep hp from dropping below zero.
