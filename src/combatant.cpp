@@ -78,3 +78,8 @@ std::string Combatant::get_name() const {
 int Combatant::get_current_hp() const {
     return current_hp;
 }
+
+// Return "Hero" or "Monster" so turn logic can identify opponents.
+std::string Combatant::get_side() const {
+    return side;
+}

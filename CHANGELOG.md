@@ -24,4 +24,4 @@
 
 - Added the Hero class declaration and a constructor that passes starting stats to Combatant
 
-
+- Added get_side so combatants can identify opponents.
