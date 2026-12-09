@@ -83,3 +83,8 @@ int Combatant::get_current_hp() const {
 std::string Combatant::get_side() const {
     return side;
 }
+// Return the initiative score used to sort the roster
+int Combatant::get_initiative() const {
+    return initiative;
+}
+
