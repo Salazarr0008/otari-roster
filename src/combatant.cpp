@@ -74,3 +74,7 @@ void Combatant::attack(Combatant* target) {
 std::string Combatant::get_name() const {
     return name;
 }
+
+int Combatant::get_current_hp() const {
+    return current_hp;
+}
