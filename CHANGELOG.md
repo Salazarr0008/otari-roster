@@ -47,3 +47,5 @@
 - Added run_round to give each living combatant one turn in initiative order
 
 - Added combat_over to detect when either side has no living combatants
+
+- Added the roster menu, numbered combat rounds, and winner announcements
