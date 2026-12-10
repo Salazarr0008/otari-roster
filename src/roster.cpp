@@ -30,3 +30,10 @@ int find_by_name(Combatant* roster[], int count, const std::string& name) {
     // The search reached the end without a match
     return -1;
 }
+
+void print_roster(Combatant* roster[], int count) {
+    // Display each combatant in the rosters current order
+    for (int i = 0; i < count; ++i) {
+        roster[i]->describe();
+    }
+}
