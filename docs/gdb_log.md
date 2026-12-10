@@ -21,6 +21,29 @@ The output is shortened to show the relevant fields. Both roster entries
 are Combatant pointers and GDB displayed the actual object types which are
 Giant Spider a Monster and Valeros a Hero.
 
+## Session 2: Tracking HP changes with a GDB watchpoint
 
+I started GDB with gdb ./build/otari_roster, set a breakpoint in
+Combatant::take_damage(), and chose menu option 2 to run one round.
+
+(gdb) break Combatant::take_damage
+(gdb) run
+Choice: 2
+Breakpoint 1, Combatant::take_damage (..., amount=8) at combatant.cpp:29
+(gdb) print current_hp
+$1 = 7
+(gdb) watch current_hp
+Hardware watchpoint 2: current_hp
+(gdb) continue
+Old value = 7
+New value = -1
+(gdb) continue
+Old value = -1
+New value = 0
+
+This is a section of the GDB output. The
+combatant started with 7 HP and took 8 damage.
+The watchpoint showed HP drop to -1, then change to 0.
+This confirmed that take_damage() keeps final HP at or above zero.
 
 
