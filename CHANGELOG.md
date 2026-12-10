@@ -42,4 +42,6 @@
 
 - Added find_by_name to search the roster for an exact name match
 
-- Added print_roster to display each combatant in inititative order
+- Added print_roster to display each combatant in initiative order
+
+- Added run_round to give each living combatant one turn in initiative order

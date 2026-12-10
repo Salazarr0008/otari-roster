@@ -37,3 +37,12 @@ void print_roster(Combatant* roster[], int count) {
         roster[i]->describe();
     }
 }
+
+void run_round(Combatant* roster[], int count) {
+    // The roster is already in initiative order
+    for (int i = 0; i < count; ++i) {
+        if (roster[i]->is_alive()) {
+            roster[i]->take_turn(roster, count);
+        }
+    }
+}

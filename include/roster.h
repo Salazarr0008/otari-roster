@@ -9,4 +9,6 @@ int find_by_name(Combatant* roster[], int count, const std::string& name);
 
 void print_roster(Combatant* roster[], int count);
 
+void run_round(Combatant* roster[], int count);
+
 #endif
