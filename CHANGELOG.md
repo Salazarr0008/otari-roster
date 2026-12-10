@@ -38,4 +38,4 @@
 
 - Added get_initiative so the roster can be sorted by initiative
 
-
+- Added insertion sort to order combatants from highest to lowest initiative while keeping original roster order for ties

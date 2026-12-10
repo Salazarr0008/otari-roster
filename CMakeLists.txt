@@ -59,6 +59,7 @@ add_library(otari_lib STATIC
     src/combatant.cpp
     src/hero.cpp
     src/monster.cpp
+    src/roster.cpp
 )
 target_include_directories(otari_lib PUBLIC include)
 
