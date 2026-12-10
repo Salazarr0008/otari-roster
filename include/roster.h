@@ -11,4 +11,6 @@ void print_roster(Combatant* roster[], int count);
 
 void run_round(Combatant* roster[], int count);
 
+bool combat_over(Combatant* roster[], int count);
+
 #endif
