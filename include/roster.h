@@ -5,5 +5,6 @@
 
 void sort_by_initiative(Combatant* roster[], int count);
 
+int find_by_name(Combatant* roster[], int count, const std::string& name);
 
 #endif

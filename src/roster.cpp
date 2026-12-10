@@ -18,3 +18,15 @@ void sort_by_initiative(Combatant* roster[], int count) {
         roster[j + 1] = current;
     }
 }
+
+int find_by_name(Combatant* roster[], int count, const std::string& name) {
+    // Check each combatant for an exact name match
+    for (int i = 0; i < count; ++i) {
+        if (roster[i]->get_name() == name) {
+            return i;
+        }
+    }
+
+    // The search reached the end without a match
+    return -1;
+}
